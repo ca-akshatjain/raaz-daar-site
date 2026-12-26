@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Raaz-daar</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      line-height: 1.6;
+      background: #ffffff;
+      color: #111111;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111111; color: #f5f5f5; }
+      a { color: #e0e0e0; }
+    }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    .meta { opacity: 0.7; font-size: 14px; margin-bottom: 28px; }
+    h2 { font-size: 18px; margin-top: 28px; }
+    nav { margin-top: 36px; display: flex; gap: 20px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <div class="meta">Raaz-daar Android App • Last updated: December 26, 2026</div>
+
+  <p>
+    Raaz-daar is a private, encrypted Android password manager designed so that only you can access your saved logins.
+  </p>
+
+  <h2>1. Data We Do Not Collect</h2>
+  <p>
+    Raaz-daar has no central developer servers, no ads, no analytics, and no tracking. We do not collect, sell, rent, or transmit your passwords, Master Password, Recovery Key, or personal information to any third party.
+  </p>
+
+  <h2>2. Google Account &amp; Google Drive Access</h2>
+  <p>
+    If you choose to sign in with Google, Raaz-daar requests <strong>only</strong> the
+    <code>https://www.googleapis.com/auth/drive.appdata</code> scope (along with your email address to display which account is connected).
+  </p>
+  <p>
+    This scope only allows Raaz-daar to store, read, update, and delete its own encrypted backup file inside a hidden app-specific folder in <strong>your own</strong> Google Drive. Raaz-daar cannot see, read, or modify any other files in your Drive.
+  </p>
+
+  <h2>3. Encryption &amp; Local Security</h2>
+  <ul>
+    <li>Your vault is encrypted on your phone using AES-256-GCM, Argon2id key derivation, and SQLCipher.</li>
+    <li>Your vault is encrypted <strong>before</strong> anything is uploaded to Google Drive.</li>
+    <li>Android Auto Backup is disabled, screenshots are blocked, and sensitive clipboard copies are marked sensitive and auto-cleared.</li>
+    <li>Autofill requires fresh authentication for every save, update, and fill, and never logs captured credentials.</li>
+  </ul>
+
+  <h2>4. Data Deletion</h2>
+  <p>
+    You can erase your local vault (and optionally delete your encrypted backup from Google Drive) anytime inside Raaz-daar using <strong>Forgot Master Password? → Erase Vault &amp; Start Fresh</strong>, or revoke Raaz-daar's access anytime in your Google Account security settings.
+  </p>
+
+  <h2>5. Contact</h2>
+  <p>
+    For questions about this Privacy Policy, contact: <a href="mailto:akshatjain1606@gmail.com">akshatjain1606@gmail.com</a>
+  </p>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+</body>
+</html>

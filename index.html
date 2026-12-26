@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raaz-daar — Private Encrypted Password Manager</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      line-height: 1.6;
+      background: #ffffff;
+      color: #111111;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111111; color: #f5f5f5; }
+      a { color: #e0e0e0; }
+      .card { border-color: #333333; }
+    }
+    .header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+    .header img { width: 56px; height: 56px; border-radius: 12px; }
+    h1 { margin: 0; font-size: 28px; }
+    .card {
+      border: 1px solid #d4d4d4;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 24px 0;
+    }
+    ul { padding-left: 20px; }
+    nav { margin-top: 32px; display: flex; gap: 20px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="raaz-daar-logo.png" alt="Raaz-daar logo" />
+    <div>
+      <h1>Raaz-daar</h1>
+      <div>Private, Encrypted Android Password Manager</div>
+    </div>
+  </div>
+
+  <p>
+    <strong>Raaz-daar</strong> keeps your logins encrypted on your phone and optionally backs up your encrypted vault to a hidden app folder in your own Google Drive.
+  </p>
+
+  <div class="card">
+    <h2>Key Highlights</h2>
+    <ul>
+      <li>Encrypted locally with AES-256-GCM, Argon2id, SQLCipher, and Android Keystore</li>
+      <li>Two-key vault envelope protected by your Master Password and one-time Recovery Key</li>
+      <li>Optional Google Drive backup using only the <code>drive.appdata</code> scope</li>
+      <li>Android Autofill support requiring fresh authentication for every save, update, and fill</li>
+      <li>Zero ads, zero analytics, zero third-party tracking</li>
+    </ul>
+  </div>
+
+  <p>
+    Support: <a href="mailto:akshatjain1606@gmail.com">akshatjain1606@gmail.com</a>
+  </p>
+
+  <nav>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+</body>
+</html>
